@@ -19,6 +19,8 @@
 # misc
 .DS_Store
 *.pem
+/Animate_reference_image_video_202607192025.MP4
+/Aravind_Yalla_SWE.pdf
 
 # debug
 npm-debug.log*

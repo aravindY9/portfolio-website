@@ -1,0 +1,84 @@
+.transition {
+  position: relative;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.lineGroup {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 10%;
+}
+
+.line {
+  height: 1px;
+  width: 100%;
+  transform-origin: left;
+  transform: scaleX(0);
+}
+
+/* Variant: Warp — orange speed lines */
+.warp .line {
+  background: linear-gradient(90deg, transparent, var(--color-accent-glow), var(--color-accent), var(--color-accent-glow), transparent);
+}
+
+/* Variant: Horizon — blue-white horizon glow */
+.horizon .line {
+  background: linear-gradient(90deg, transparent, rgba(100, 160, 255, 0.3), rgba(200, 220, 255, 0.5), rgba(100, 160, 255, 0.3), transparent);
+}
+
+/* Variant: Shatter — scattered red-orange fragments */
+.shatter .line {
+  background: linear-gradient(90deg, transparent, rgba(255, 100, 60, 0.4), rgba(232, 122, 46, 0.6), rgba(255, 100, 60, 0.4), transparent);
+  transform-origin: center;
+}
+
+.shatter .line:nth-child(odd) {
+  transform-origin: right;
+}
+
+/* Variant: Vortex — converging purple */
+.vortex .line {
+  background: linear-gradient(90deg, transparent, rgba(155, 122, 232, 0.3), rgba(155, 122, 232, 0.5), rgba(155, 122, 232, 0.3), transparent);
+}
+
+.vortex .lineGroup {
+  gap: 4px;
+}
+
+/* Center orb */
+.orb {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.warp .orb {
+  background: var(--color-accent);
+  box-shadow: 0 0 30px var(--color-accent-glow), 0 0 60px var(--color-accent-dim);
+}
+
+.horizon .orb {
+  background: rgba(180, 210, 255, 0.8);
+  box-shadow: 0 0 30px rgba(100, 160, 255, 0.4), 0 0 60px rgba(100, 160, 255, 0.15);
+}
+
+.shatter .orb {
+  background: rgba(255, 120, 60, 0.9);
+  box-shadow: 0 0 30px rgba(255, 100, 60, 0.4), 0 0 60px rgba(255, 100, 60, 0.15);
+}
+
+.vortex .orb {
+  background: rgba(155, 122, 232, 0.9);
+  box-shadow: 0 0 30px rgba(155, 122, 232, 0.4), 0 0 60px rgba(155, 122, 232, 0.15);
+}

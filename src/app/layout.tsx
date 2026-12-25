@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import SmoothScroll from "@/components/SmoothScroll";
-import ScrollProgress from "@/components/ScrollProgress";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -28,10 +26,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        <SmoothScroll>
-          <ScrollProgress />
-          {children}
-        </SmoothScroll>
+        {children}
       </body>
     </html>
   );

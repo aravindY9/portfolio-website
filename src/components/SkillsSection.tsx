@@ -7,32 +7,7 @@ import styles from './SkillsSection.module.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const SKILLS = [
-  {
-    category: 'Languages',
-    items: ['Python', 'Java', 'TypeScript', 'JavaScript', 'SQL'],
-  },
-  {
-    category: 'AI & ML',
-    items: ['Generative AI', 'AI Agents', 'Multi-Agent Systems', 'LangChain', 'LangGraph', 'RAG Pipelines', 'NLP', 'PyTorch', 'TensorFlow'],
-  },
-  {
-    category: 'Cloud',
-    items: ['AWS Lambda', 'Step Functions', 'Bedrock', 'DynamoDB', 'S3', 'CDK', 'EventBridge', 'Docker', 'Kubernetes'],
-  },
-  {
-    category: 'Databases',
-    items: ['PostgreSQL', 'MongoDB', 'DynamoDB', 'Redis', 'Elasticsearch', 'Pinecone', 'FAISS'],
-  },
-  {
-    category: 'Frameworks',
-    items: ['FastAPI', 'Flask', 'Node.js', 'React', 'Next.js', 'LangChain', 'MCP', 'GraphQL'],
-  },
-  {
-    category: 'Architecture',
-    items: ['System Design', 'Microservices', 'Event-Driven', 'Serverless', 'REST APIs', 'CI/CD', 'Distributed Systems'],
-  },
-];
+import { SKILLS } from '@/app/portfolio';
 
 export default function SkillsSection() {
   const sectionRef = useRef<HTMLElement>(null);

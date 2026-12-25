@@ -7,22 +7,7 @@ import styles from './EducationSection.module.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const EDUCATION = [
-  {
-    degree: 'Master of Science',
-    field: 'Computer Science',
-    institution: 'University of Texas at Arlington',
-    year: '2024',
-    side: 'left' as const,
-  },
-  {
-    degree: 'Bachelor of Technology',
-    field: 'Computer Science',
-    institution: 'SRM Institute of Science and Technology',
-    year: '2020',
-    side: 'right' as const,
-  },
-];
+import { EDUCATION } from '@/app/portfolio';
 
 export default function EducationSection() {
   const sectionRef = useRef<HTMLElement>(null);

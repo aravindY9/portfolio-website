@@ -7,35 +7,7 @@ import styles from './ProjectsSection.module.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const PROJECTS = [
-  {
-    number: '01',
-    title: 'Enterprise Knowledge Retrieval',
-    subtitle: 'RAG-Powered Semantic Search',
-    description:
-      'Scalable retrieval-augmented generation platform enabling semantic search across enterprise documentation with vector embedding pipelines and contextual query answering.',
-    tags: ['Python', 'FastAPI', 'LangChain', 'Pinecone', 'FAISS'],
-    color: '#9b7ae8',
-  },
-  {
-    number: '02',
-    title: 'E-Commerce Backend Engine',
-    subtitle: 'High-Performance Transaction System',
-    description:
-      'Scalable backend handling 10K+ daily transactions with Redis caching (40% read boost), async Celery + RabbitMQ job processing, and CI/CD production deployment.',
-    tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Docker'],
-    color: '#4fd1a5',
-  },
-  {
-    number: '03',
-    title: 'Distributed Log Analytics',
-    subtitle: 'Real-Time Stream Processing',
-    description:
-      'Distributed system processing 2M+ log events/hour with fault-tolerant Kafka queues, Spark stream processing, and real-time anomaly detection dashboards.',
-    tags: ['Python', 'Kafka', 'Spark', 'REST APIs'],
-    color: '#e8a84f',
-  },
-];
+import { PROJECTS } from '@/app/portfolio';
 
 export default function ProjectsSection() {
   const sectionRef = useRef<HTMLElement>(null);

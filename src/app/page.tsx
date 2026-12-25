@@ -28,17 +28,16 @@ export default function Home() {
         <a href="#contact">Contact</a>
       </nav>
       <header>
-        <svg className="portrait" viewBox="0 0 836 470.5" aria-hidden="true">
-          <defs>
-            <clipPath id="silhouette">
-              <path d="M211 471 Q213 427 231 356 Q237 310 272 288 Q285 278 344 255 Q359 247 365 234 L383 236 Q391 235 385 213 L379 192 Q371 200 366 176 Q363 160 367 148 Q350 126 365 90 Q376 56 412 51 Q448 42 475 54 Q495 60 497 83 Q508 100 496 152 Q502 171 497 192 L493 192 Q486 220 476 230 L476 247 Q481 256 497 267 L551 295 Q578 307 589 385 Q595 424 590 456 L599 471Z" />
-            </clipPath>
-          </defs>
-          <image href={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/aravind.png`} width="836" height="470.5" clipPath="url(#silhouette)" />
-        </svg>
+        <div
+          className="portrait"
+          aria-hidden="true"
+          style={{ backgroundImage: `url("${process.env.NEXT_PUBLIC_BASE_PATH || ''}/aravind.png")` }}
+        />
         <h1>Aravind Yalla</h1>
-        <div className="ticker" aria-hidden="true">
-          {[0,1,2,3].map(i => <span key={i}>Aravind Yalla</span>)}
+        <div className="lettering" aria-hidden="true">
+          <div className="ticker">
+            {[0,1,2,3].map(i => <span key={i}>Aravind Yalla</span>)}
+          </div>
         </div>
         <div className="caption"><span>Software Engineer</span><a href="#about">Scroll ↓</a></div>
       </header>
@@ -83,7 +82,6 @@ export default function Home() {
         <h2>Get in touch</h2>
         <a className="email" href="mailto:aravindyalla99@gmail.com">aravindyalla99@gmail.com ↗</a>
         <div className="links">
-          <a href="tel:+14693479973">+1 (469) 347-9973</a>
           <a href="https://www.linkedin.com/in/aravind-yalla/">LinkedIn ↗</a>
           <a href="https://github.com/aravindY9">GitHub ↗</a>
           <a href="#home">Back to top ↑</a>
